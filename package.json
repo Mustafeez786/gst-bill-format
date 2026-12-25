@@ -1,0 +1,16 @@
+{
+  "name": "gst-bill-format",
+  "version": "1.0.0",
+  "description": "GST bill format for India: CGST, SGST, UTGST or IGST worked out, printed on a clean A4 page. No packages.",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": { "gst-bill-format": "cli.js" },
+  "files": ["index.js", "cli.js", "examples/bill.json"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["gst", "gst-bill-format", "gst-invoice", "india", "invoice", "cgst", "sgst", "igst", "gstin", "hsn"],
+  "homepage": "https://gstbillformat.in",
+  "repository": "github:Mustafeez786/gst-bill-format",
+  "author": "Mustafeez Alam",
+  "license": "MIT"
+}
