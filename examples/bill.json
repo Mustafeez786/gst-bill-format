@@ -1,0 +1,14 @@
+{
+  "number": "26-27/001",
+  "date": "26-Dec-2026",
+  "seller": { "name": "Example Hardware Store", "address": "Station Road\nDeoghar 814112", "gstin": "", "state": "20", "phone": "" },
+  "buyer": { "name": "Example Constructions", "address": "Main Road\nRanchi 834001", "gstin": "", "state": "20" },
+  "details": { "Vehicle No.": "", "Payment": "Online" },
+  "items": [
+    { "name": "Drill Machine 13 mm", "hsn": "8467", "qty": 4, "unit": "PCS", "rate": 2200, "gst": 18 },
+    { "name": "Measuring Tape 5 m", "hsn": "9017", "qty": 20, "unit": "PCS", "rate": 145, "gst": 18, "discount": 5 }
+  ],
+  "bank": "Bank: \nAccount No.: \nIFSC: ",
+  "terms": "Goods once sold will not be taken back.",
+  "copies": ["Original for Recipient", "Duplicate for Transporter", "Triplicate for Supplier"]
+}
